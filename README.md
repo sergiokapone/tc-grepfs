@@ -2,7 +2,7 @@
 
 A file system plugin (WFX) for Total Commander, 32 and 64 bit, freeware. It runs [ripgrep](https://github.com/BurntSushi/ripgrep) (included) and shows what it found as a folder.
 
-**Download:** [GrepFS 1.1](https://github.com/sergiokapone/tc-grepfs/releases/latest)
+**Download:** [GrepFS 1.2](https://github.com/sergiokapone/tc-grepfs/releases/latest)
 
 ![The search window](screenshots/search.png)
 
@@ -15,7 +15,7 @@ A file system plugin (WFX) for Total Commander, 32 and 64 bit, freeware. It runs
 - **F4** and **F5** work on the real file. **F8** only removes the row from the results; the file is never deleted, and moving is refused.
 - Regular expressions, match case, whole words, hidden files, `.gitignore`, file masks (`*.c;*.h`, `!*.log`).
 - **Ctrl+Q** on a result shows every match with a few lines around it, highlighted (needs the Lister part, see below).
-- **PDF, DOCX, ODT, EPUB** (optional, see below); for a PDF the page of the first match.
+- **PDF, DjVu, DOCX, ODT, EPUB** (optional, see below); for PDF and DjVu the page of the first match.
 - Search only in the **selected** files and folders, or **narrow down** the found files by another text.
 - Drop-down lists of earlier search texts and ready file masks.
 - Skips `node_modules`, `__pycache__`, `build` and `_archive` folders: a visible check box in the search window; the list is a setting.
@@ -26,7 +26,7 @@ A file system plugin (WFX) for Total Commander, 32 and 64 bit, freeware. It runs
 
 ## Install
 
-1. Open `GrepFS-1.1.zip` in Total Commander and confirm the installation.
+1. Open `GrepFS-1.2.zip` in Total Commander and confirm the installation.
 2. The plugin appears in Network Neighborhood as `GrepFS`. Keep this name: F3 and the button below rely on it.
 
 ## Search the current folder with a hotkey (recommended)
@@ -59,7 +59,7 @@ The zip also holds `GrepFS.wlx` / `GrepFS.wlx64`. Add it in *Configuration - Opt
 
 ## PDF and documents
 
-Tick *In PDF and documents* in the search window. PDF needs `pdftotext.exe` (Poppler or Xpdf), DOCX, ODT and EPUB need `pandoc.exe`; both are found in `PATH` or set in the settings. They are not included. The converted text is cached in the plugin folder (removed after 60 days), so only the first search is slow. For a PDF the *Fragment* column starts with the page number, and Enter opens [SumatraPDF](https://www.sumatrapdfreader.org/) (if found in `PATH`) or your *PDF viewer at a page* on that page.
+Tick *In PDF, DjVu, documents* in the search window. DjVu needs nothing: the plugin reads its text layer itself. PDF needs `pdftotext.exe` (Poppler or Xpdf), DOCX, ODT and EPUB need `pandoc.exe`; they are found in `PATH` or set in the settings and are not included. A scan without a text layer has nothing to search in. The converted text is cached in the plugin folder (removed after 60 days), so only the first search is slow. For a PDF or DjVu the *Fragment* column starts with the page number, and Enter opens [SumatraPDF](https://www.sumatrapdfreader.org/) (if found in `PATH`) or your *PDF viewer at a page* on that page.
 
 ## The editor
 
@@ -78,6 +78,12 @@ If nothing is set, GrepFS uses the first installed of Notepad++, VS Code, VSCodi
 - Settings and the remembered searches (with the searched words and folders) are stored in the plugin folder.
 
 ## Version history
+
+### 1.2 (2026-12-07)
+
+- Search in DjVu (text layer), no extra programs needed.
+- Fixed: Stop now ends a search in documents at once.
+- `gfpre.exe` started by hand tells what it is.
 
 ### 1.1 (2026-12-07)
 

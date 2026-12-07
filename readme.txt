@@ -1,4 +1,4 @@
-GrepFS 1.1 - search in file contents for Total Commander (file system plugin, 32 and 64 bit)
+GrepFS 1.2 - search in file contents for Total Commander (file system plugin, 32 and 64 bit)
 Freeware. https://github.com/sergiokapone/tc-grepfs
 
 WHAT IT DOES
@@ -35,9 +35,10 @@ QUICK VIEW (Ctrl+Q) WITH ALL MATCHES
   plugin folder and move it to the top of the list. It takes only files of a GrepFS result.
 
 PDF AND DOCUMENTS
-  Tick "In PDF and documents". PDF needs pdftotext.exe (Poppler or Xpdf), DOCX, ODT and EPUB
-  need pandoc.exe: from PATH or set in the settings. For a PDF the page is shown, and
-  Enter opens SumatraPDF (or your "PDF viewer at a page") on it.
+  Tick "In PDF, DjVu, documents". DjVu needs nothing else. PDF needs pdftotext.exe (Poppler
+  or Xpdf), DOCX, ODT and EPUB need pandoc.exe: from PATH or set in the settings.
+  For PDF and DjVu the page is shown, and Enter opens SumatraPDF (or your "PDF viewer at a
+  page") on it.
 
 LISTS, SKIPPED FOLDERS, EXPORT
   "Find" and "Files" drop down earlier texts and ready masks (settings: "Mask sets").
