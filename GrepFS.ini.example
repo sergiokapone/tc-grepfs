@@ -1,0 +1,28 @@
+; GrepFS settings. Copy to GrepFS.ini next to the plugin, or use the "Settings" row in the plugin.
+; Every key may be left out: the value shown is the default.
+[GrepFS]
+; The editor opened on a found file. %f file, %l line, %c column; environment variables work.
+; Empty = the first installed of Notepad++, VS Code, VSCodium, Sublime Text; without them the Windows
+; "edit" action (no line). The value needs the outer pair of quotes:
+; LineEditor=""C:\Program Files\Microsoft VS Code\Code.exe" -g "%f:%l:%c""
+; LineEditor=""C:\Program Files\Notepad++\notepad++.exe" -n%l -c%c "%f""
+LineEditor=
+; Enter on a found file: editor (at the found line) or goto (show the file in the panel)
+Enter=editor
+; F3 on a found file opens the editor at the line, whatever TC's viewer setting is
+F3Hook=1
+; ripgrep: empty = rg.exe next to the plugin, then in PATH
+RgPath=
+MaxFiles=5000
+; skip bigger files, e.g. 50M (empty = no limit)
+MaxFileSize=
+KeepSearches=30
+; text with non-ASCII letters is searched a second time in this encoding (none = only UTF-8 / UTF-16)
+ExtraEncoding=windows-1251
+RgArgs=
+DefaultColumns=1
+SettingsEntry=1
+; auto | light | dark
+Theme=auto
+; auto | uk | ru | en
+Language=auto

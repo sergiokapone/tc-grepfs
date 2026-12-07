@@ -1,0 +1,33 @@
+GrepFS - Freeware License
+
+Copyright (c) 2026 sergiokapone. All rights reserved.
+
+GrepFS (the files GrepFS.wfx and GrepFS.wfx64, their documentation and the example
+settings file) is FREEWARE. The source code is not published.
+
+You MAY:
+  - use GrepFS free of charge, for private, educational and commercial purposes,
+    on any number of computers;
+  - copy and distribute the original, unmodified archive (GrepFS-x.y.zip) free of
+    charge, provided that this license file stays in it. Putting it on software
+    archives, mirrors and plugin collections is welcome.
+
+You MAY NOT:
+  - sell GrepFS or charge for its distribution (a reasonable media or download fee
+    of a software archive is fine);
+  - modify, decompile, disassemble, reverse engineer or otherwise try to extract the
+    source code of GrepFS, or remove or change its copyright notices;
+  - present GrepFS as your own work.
+
+THIRD PARTY. The archive contains rg.exe (ripgrep, Copyright (c) 2015 Andrew Gallant),
+distributed under its own license, the MIT license or the Unlicense, at your choice.
+The restrictions above do not apply to it.
+
+NO WARRANTY. GrepFS is provided "AS IS", without warranty of any kind, express or
+implied, including but not limited to merchantability, fitness for a particular purpose
+and non-infringement. The author is not liable for any damage or loss of data arising
+from the use of, or the inability to use, GrepFS. You use it at your own risk.
+
+The author keeps all rights not expressly granted here.
+
+Bugs and questions: https://github.com/sergiokapone/tc-grepfs
