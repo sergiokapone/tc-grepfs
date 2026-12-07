@@ -13,6 +13,18 @@ Enter=editor
 F3Hook=1
 ; ripgrep: empty = rg.exe next to the plugin, then in PATH
 RgPath=
+; documents ("In PDF and documents"): converters, empty = from PATH
+PdfToText=
+Pandoc=
+; a PDF at the found page (%f %l); empty = SumatraPDF from PATH, else the usual program
+PdfViewer=
+; folder names skipped unless the check box is off: empty = node_modules;__pycache__;build;_archive; none = nothing
+ExcludeDirs=
+; ready masks of the "Files" list, sets separated by |; empty = built-in sets
+Masks=
+; the Quick View of a found file
+FontSize=10
+Wrap=1
 MaxFiles=5000
 ; skip bigger files, e.g. 50M (empty = no limit)
 MaxFileSize=

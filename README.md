@@ -2,9 +2,11 @@
 
 A file system plugin (WFX) for Total Commander, 32 and 64 bit, freeware. It runs [ripgrep](https://github.com/BurntSushi/ripgrep) (included) and shows what it found as a folder.
 
-**Download:** [GrepFS 1.0](https://github.com/sergiokapone/tc-grepfs/releases/latest)
+**Download:** [GrepFS 1.1](https://github.com/sergiokapone/tc-grepfs/releases/latest)
 
 ![The search window](screenshots/search.png)
+
+![Quick View of a found file: every match](screenshots/quickview.png)
 
 ## What it does
 
@@ -12,13 +14,19 @@ A file system plugin (WFX) for Total Commander, 32 and 64 bit, freeware. It runs
 - **Enter** or **F3** opens the file in your editor **at the found line**. **Alt+Enter** shows the file in its real folder.
 - **F4** and **F5** work on the real file. **F8** only removes the row from the results; the file is never deleted, and moving is refused.
 - Regular expressions, match case, whole words, hidden files, `.gitignore`, file masks (`*.c;*.h`, `!*.log`).
+- **Ctrl+Q** on a result shows every match with a few lines around it, highlighted (needs the Lister part, see below).
+- **PDF, DOCX, ODT, EPUB** (optional, see below); for a PDF the page of the first match.
+- Search only in the **selected** files and folders, or **narrow down** the found files by another text.
+- Drop-down lists of earlier search texts and ready file masks.
+- Skips `node_modules`, `__pycache__`, `build` and `_archive` folders: a visible check box in the search window; the list is a setting.
+- **Export the matches** of a result to Markdown or text, one `file:line: text` per matching line.
 - UTF-8 and UTF-16, plus a second pass in a national code page (windows-1251 by default) for non-ASCII text.
 - The last searches stay as folders in the plugin root; each can be repeated or changed.
 - A settings window; dark and light theme; English, Russian and Ukrainian.
 
 ## Install
 
-1. Open `GrepFS-1.0.zip` in Total Commander and confirm the installation.
+1. Open `GrepFS-1.1.zip` in Total Commander and confirm the installation.
 2. The plugin appears in Network Neighborhood as `GrepFS`. Keep this name: F3 and the button below rely on it.
 
 ## Search the current folder with a hotkey (recommended)
@@ -33,6 +41,25 @@ menu=Search in file contents here (GrepFS)
 ```
 
 Then give `em_GrepHere` a hotkey, for example **Ctrl+Alt+G**. Keep the plugin path in `cmd=`: Total Commander reads `%` in `param=` as its own placeholders. Adjust the path if you installed the plugin elsewhere. This command needs 64-bit Total Commander.
+
+## Search in the selected files and folders
+
+A second user command, for example on **Ctrl+Alt+Shift+G** (64-bit Total Commander):
+
+```ini
+[em_GrepSel]
+cmd=%SystemRoot%\System32\rundll32.exe "%COMMANDER_PATH%\plugins\wfx\GrepFS\GrepFS.wfx64",GrepSel
+param=%WL
+menu=Search in the selected (GrepFS)
+```
+
+## Quick View with all matches
+
+The zip also holds `GrepFS.wlx` / `GrepFS.wlx64`. Add it in *Configuration - Options - Plugins - Lister plugins (WLX)* and move it to the **top** of the list. It takes only files of a GrepFS result list; all other files go to your usual viewers.
+
+## PDF and documents
+
+Tick *In PDF and documents* in the search window. PDF needs `pdftotext.exe` (Poppler or Xpdf), DOCX, ODT and EPUB need `pandoc.exe`; both are found in `PATH` or set in the settings. They are not included. The converted text is cached in the plugin folder (removed after 60 days), so only the first search is slow. For a PDF the *Fragment* column starts with the page number, and Enter opens [SumatraPDF](https://www.sumatrapdfreader.org/) (if found in `PATH`) or your *PDF viewer at a page* on that page.
 
 ## The editor
 
@@ -51,6 +78,13 @@ If nothing is set, GrepFS uses the first installed of Notepad++, VS Code, VSCodi
 - Settings and the remembered searches (with the searched words and folders) are stored in the plugin folder.
 
 ## Version history
+
+### 1.1 (2026-12-07)
+
+- Quick View (Ctrl+Q) with every match and its context.
+- Search in PDF, DOCX, ODT, EPUB.
+- Search in the selected files and folders; *Narrow down* among the found files.
+- Lists of earlier texts and ready masks; skipped folders; export of the matches.
 
 ### 1.0 (2026-12-07)
 

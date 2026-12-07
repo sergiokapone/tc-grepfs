@@ -1,4 +1,4 @@
-GrepFS 1.0 - search in file contents for Total Commander (file system plugin, 32 and 64 bit)
+GrepFS 1.1 - search in file contents for Total Commander (file system plugin, 32 and 64 bit)
 Freeware. https://github.com/sergiokapone/tc-grepfs
 
 WHAT IT DOES
@@ -21,6 +21,29 @@ SEARCH THE CURRENT FOLDER WITH A HOTKEY (64-bit TC)
   cmd=%SystemRoot%\System32\rundll32.exe "%COMMANDER_PATH%\plugins\wfx\GrepFS\GrepFS.wfx64",GrepHere
   param=%P
   menu=Search in file contents here (GrepFS)
+
+SEARCH IN THE SELECTED FILES AND FOLDERS (64-bit TC)
+  [em_GrepSel]
+  cmd=%SystemRoot%\System32\rundll32.exe "%COMMANDER_PATH%\plugins\wfx\GrepFS\GrepFS.wfx64",GrepSel
+  param=%WL
+  menu=Search in the selected (GrepFS)
+
+  In a result list the row "Narrow down" searches another text among the found files only.
+
+QUICK VIEW (Ctrl+Q) WITH ALL MATCHES
+  Configuration - Options - Plugins - Lister plugins (WLX) - Add: choose GrepFS.wlx in the
+  plugin folder and move it to the top of the list. It takes only files of a GrepFS result.
+
+PDF AND DOCUMENTS
+  Tick "In PDF and documents". PDF needs pdftotext.exe (Poppler or Xpdf), DOCX, ODT and EPUB
+  need pandoc.exe: from PATH or set in the settings. For a PDF the page is shown, and
+  Enter opens SumatraPDF (or your "PDF viewer at a page") on it.
+
+LISTS, SKIPPED FOLDERS, EXPORT
+  "Find" and "Files" drop down earlier texts and ready masks (settings: "Mask sets").
+  The folders node_modules, __pycache__, build and _archive are skipped while the box
+  "Skip the folders" is checked (settings: "Folders to skip", or none).
+  The row "Export the matches" saves every match as file:line: text to .md or .txt.
 
 EDITOR
   Empty setting = the first installed of Notepad++, VS Code, VSCodium, Sublime Text.
