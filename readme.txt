@@ -1,4 +1,4 @@
-GrepFS 1.2 - search in file contents for Total Commander (file system plugin, 32 and 64 bit)
+GrepFS 1.3 - search in file contents for Total Commander (file system plugin, 32 and 64 bit)
 Freeware. https://github.com/sergiokapone/tc-grepfs
 
 WHAT IT DOES
@@ -35,10 +35,18 @@ QUICK VIEW (Ctrl+Q) WITH ALL MATCHES
   plugin folder and move it to the top of the list. It takes only files of a GrepFS result.
 
 PDF AND DOCUMENTS
-  Tick "In PDF, DjVu, documents". DjVu needs nothing else. PDF needs pdftotext.exe (Poppler
-  or Xpdf), DOCX, ODT and EPUB need pandoc.exe: from PATH or set in the settings.
-  For PDF and DjVu the page is shown, and Enter opens SumatraPDF (or your "PDF viewer at a
-  page") on it.
+  The search window has a box for each: PDF, DjVu, "DOCX, ODT, EPUB". DjVu needs nothing.
+  PDF needs pdftotext.exe (Xpdf command line tools: https://www.xpdfreader.com/download.html),
+  DOCX, ODT and EPUB need pandoc.exe (https://github.com/jgm/pandoc/releases/latest). Put
+  them into the plugin folder, or into PATH, or set their paths in the settings. While a
+  program is missing, its box is grey and a link under it tells what to do.
+  For PDF and DjVu the page is shown, and Enter opens the book on it: a PDF in SumatraPDF (or
+  your "PDF viewer at a page"), a DjVu in the program associated with .djvu (WinDjView and
+  SumatraPDF are given the page; or set "DjVu viewer at a page").
+
+  The extracted text is kept in %LOCALAPPDATA%\GrepFS.cache, for 60 days. The settings can
+  put it elsewhere ("." = in the plugin folder). The row "Clear the cache" in the plugin
+  root shows how much there is and deletes it.
 
 LISTS, SKIPPED FOLDERS, EXPORT
   "Find" and "Files" drop down earlier texts and ready masks (settings: "Mask sets").

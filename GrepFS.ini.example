@@ -18,6 +18,11 @@ PdfToText=
 Pandoc=
 ; a PDF at the found page (%f %l); empty = SumatraPDF from PATH, else the usual program
 PdfViewer=
+; the same for DjVu; empty = the program Windows opens .djvu with (WinDjView and SumatraPDF get the page)
+DjvuViewer=
+; where the text of books and documents is cached (in a folder GrepFS.cache inside it): empty = %LOCALAPPDATA%,
+; . = the plugin folder
+TextCache=
 ; folder names skipped unless the check box is off: empty = node_modules;__pycache__;build;_archive; none = nothing
 ExcludeDirs=
 ; ready masks of the "Files" list, sets separated by |; empty = built-in sets

@@ -2,7 +2,7 @@
 
 A file system plugin (WFX) for Total Commander, 32 and 64 bit, freeware. It runs [ripgrep](https://github.com/BurntSushi/ripgrep) (included) and shows what it found as a folder.
 
-**Download:** [GrepFS 1.2](https://github.com/sergiokapone/tc-grepfs/releases/latest)
+**Download:** [GrepFS 1.3](https://github.com/sergiokapone/tc-grepfs/releases/latest)
 
 ![The search window](screenshots/search.png)
 
@@ -26,7 +26,7 @@ A file system plugin (WFX) for Total Commander, 32 and 64 bit, freeware. It runs
 
 ## Install
 
-1. Open `GrepFS-1.2.zip` in Total Commander and confirm the installation.
+1. Open `GrepFS-1.3.zip` in Total Commander and confirm the installation.
 2. The plugin appears in Network Neighborhood as `GrepFS`. Keep this name: F3 and the button below rely on it.
 
 ## Search the current folder with a hotkey (recommended)
@@ -59,7 +59,15 @@ The zip also holds `GrepFS.wlx` / `GrepFS.wlx64`. Add it in *Configuration - Opt
 
 ## PDF and documents
 
-Tick *In PDF, DjVu, documents* in the search window. DjVu needs nothing: the plugin reads its text layer itself. PDF needs `pdftotext.exe` (Poppler or Xpdf), DOCX, ODT and EPUB need `pandoc.exe`; they are found in `PATH` or set in the settings and are not included. A scan without a text layer has nothing to search in. The converted text is cached in the plugin folder (removed after 60 days), so only the first search is slow. For a PDF or DjVu the *Fragment* column starts with the page number, and Enter opens [SumatraPDF](https://www.sumatrapdfreader.org/) (if found in `PATH`) or your *PDF viewer at a page* on that page.
+The search window has a box for each kind of document:
+
+| Box | Needs |
+|---|---|
+| **DjVu** | nothing: the plugin reads the text layer itself |
+| **PDF** | `pdftotext.exe` from the [Xpdf command line tools](https://www.xpdfreader.com/download.html) (or Poppler) |
+| **DOCX, ODT, EPUB** | `pandoc.exe` from [Pandoc](https://github.com/jgm/pandoc/releases/latest) |
+
+Neither program is included. Put `pdftotext.exe` / `pandoc.exe` into the plugin folder, or have them in `PATH`, or set their paths in the settings. While a program is missing, its box is grey and a link under it tells where to get it. A scan without a text layer has nothing to search in. The converted text is cached in `%LOCALAPPDATA%\GrepFS.cache` (removed after 60 days), so only the first search is slow. The folder is a setting: `.` keeps the cache in the plugin folder. For a PDF or DjVu the *Fragment* column starts with the page number, and Enter opens it on that page: a PDF in [SumatraPDF](https://www.sumatrapdfreader.org/) (if found in `PATH`) or your *PDF viewer at a page*; a DjVu in the program Windows opens `.djvu` with (WinDjView and SumatraPDF are given the page) or your *DjVu viewer at a page*.
 
 ## The editor
 
@@ -78,6 +86,17 @@ If nothing is set, GrepFS uses the first installed of Notepad++, VS Code, VSCodi
 - Settings and the remembered searches (with the searched words and folders) are stored in the plugin folder.
 
 ## Version history
+
+### 1.3 (2026-12-07)
+
+- Separate boxes for PDF, DjVu and DOCX/ODT/EPUB.
+- A box without its program is grey, with a link that tells what to download and where to put it.
+- `pdftotext.exe` and `pandoc.exe` are also found in the plugin folder.
+- DjVu opens in the program associated with `.djvu`, WinDjView at the found page.
+- Fixed: files with very long names lost their extension and icon in the results.
+- Fixed: the text cache of the plugin is not searched.
+- The text cache of books moved from the plugin folder to `%LOCALAPPDATA%\GrepFS.cache` (a portable TC does not carry it around); a setting chooses another place.
+- A row **Clear the cache** in the plugin root: shows how much extracted text there is and deletes it.
 
 ### 1.2 (2026-12-07)
 
