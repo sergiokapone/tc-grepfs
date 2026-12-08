@@ -59,7 +59,7 @@ menu=Search in the selected (GrepFS)
 
 ## Quick View with all matches
 
-The zip also holds `GrepFS.wlx` / `GrepFS.wlx64`. Add it in *Configuration - Options - Plugins - Lister plugins (WLX)* and move it to the **top** of the list. It takes only files of a GrepFS result list; all other files go to your usual viewers.
+The zip also holds `GrepFS.wlx` / `GrepFS.wlx64`. Add it in *Configuration - Options - Plugins - Lister plugins (WLX)* and move it to the **top** of the list. It takes only files of a GrepFS result list; all other files go to your usual viewers. A found DjVu book is left to [DjVuView](https://github.com/sergiokapone/tc-djvuview), if you have it.
 
 ## PDF and documents
 
@@ -93,6 +93,7 @@ If nothing is set, GrepFS uses the first installed of Notepad++, VS Code, VSCodi
 
 ### 1.5 (2026-12-08)
 
+- **Fixed:** Ctrl+Q / Lister on a result did not show the matches in Total Commander (since 1.1).
 - The search window lists the files as they are found.
 - [DjVuView](https://github.com/sergiokapone/tc-djvuview) 1.1 gets the found page and text from GrepFS and shows them.
 
