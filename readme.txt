@@ -1,4 +1,4 @@
-GrepFS 1.3 - search in file contents for Total Commander (file system plugin, 32 and 64 bit)
+GrepFS 1.4 - search in file contents for Total Commander (file system plugin, 32 and 64 bit)
 Freeware. https://github.com/sergiokapone/tc-grepfs
 
 WHAT IT DOES
@@ -9,6 +9,10 @@ WHAT IT DOES
   Alt+Enter   show the file in its real folder
   F4, F5      work on the real file
   F8          removes the row from the results only; no file is ever deleted
+
+  A plain text search finds a phrase even when a line ends in the middle of it, and takes
+  the Cyrillic letters ie and io as one. In books, words hyphenated at the end of a line
+  are found as whole words.
 
 INSTALL
   Open this zip in Total Commander and confirm. The plugin appears in Network Neighborhood

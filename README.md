@@ -2,7 +2,7 @@
 
 A file system plugin (WFX) for Total Commander, 32 and 64 bit, freeware. It runs [ripgrep](https://github.com/BurntSushi/ripgrep) (included) and shows what it found as a folder.
 
-**Download:** [GrepFS 1.3](https://github.com/sergiokapone/tc-grepfs/releases/latest)
+**Download:** [GrepFS 1.4](https://github.com/sergiokapone/tc-grepfs/releases/latest)
 
 ![The search window](screenshots/search.png)
 
@@ -16,6 +16,8 @@ A file system plugin (WFX) for Total Commander, 32 and 64 bit, freeware. It runs
 - Regular expressions, match case, whole words, hidden files, `.gitignore`, file masks (`*.c;*.h`, `!*.log`).
 - **Ctrl+Q** on a result shows every match with a few lines around it, highlighted (needs the Lister part, see below).
 - **PDF, DjVu, DOCX, ODT, EPUB** (optional, see below); for PDF and DjVu the page of the first match.
+- A **phrase** is found even when a line ends in the middle of it; **е** and **ё** count as one letter (plain text search, not in regular expressions).
+- In books, **words hyphenated** at the end of a line are found as whole words.
 - Search only in the **selected** files and folders, or **narrow down** the found files by another text.
 - Drop-down lists of earlier search texts and ready file masks.
 - Skips `node_modules`, `__pycache__`, `build` and `_archive` folders: a visible check box in the search window; the list is a setting.
@@ -26,7 +28,7 @@ A file system plugin (WFX) for Total Commander, 32 and 64 bit, freeware. It runs
 
 ## Install
 
-1. Open `GrepFS-1.3.zip` in Total Commander and confirm the installation.
+1. Open `GrepFS-1.4.zip` in Total Commander and confirm the installation.
 2. The plugin appears in Network Neighborhood as `GrepFS`. Keep this name: F3 and the button below rely on it.
 
 ## Search the current folder with a hotkey (recommended)
@@ -86,6 +88,15 @@ If nothing is set, GrepFS uses the first installed of Notepad++, VS Code, VSCodi
 - Settings and the remembered searches (with the searched words and folders) are stored in the plugin folder.
 
 ## Version history
+
+### 1.4 (2026-12-08)
+
+- PDF, DjVu and documents: words hyphenated at a line end are found.
+- A phrase broken over a line end is found, in books and in text files.
+- е and ё are the same letter in a plain text search.
+- Documents on paths longer than 259 characters are read.
+- Turning dots in the progress window while a search runs.
+- The text of the books is extracted again once (the first search is slow); *Clear the cache* removes the old one at once.
 
 ### 1.3 (2026-12-07)
 
