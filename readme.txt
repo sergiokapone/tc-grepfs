@@ -59,7 +59,9 @@ LISTS, SKIPPED FOLDERS, EXPORT
   "Find" and "Files" drop down earlier texts and ready masks (settings: "Mask sets").
   The folders node_modules, __pycache__, build and _archive are skipped while the box
   "Skip the folders" is checked (settings: "Folders to skip", or none).
-  The row "Export the matches" saves every match as file:line: text to .md or .txt.
+  The row "Export the matches" saves the matches to .md (a link to the page or line on each)
+  or to .txt (file:line: text). A program of your own can open such a link at the page:
+  rundll32.exe "<plugin folder>\GrepFS.wfx64",GrepOpen <link>   (non-ASCII as %XX, UTF-8)
 
 EDITOR
   Empty setting = the first installed of Notepad++, VS Code, VSCodium, Sublime Text.

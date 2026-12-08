@@ -23,7 +23,7 @@ A file system plugin (WFX) for Total Commander, 32 and 64 bit, freeware. It runs
 - Search only in the **selected** files and folders, or **narrow down** the found files by another text.
 - Drop-down lists of earlier search texts and ready file masks.
 - Skips `node_modules`, `__pycache__`, `build` and `_archive` folders: a visible check box in the search window; the list is a setting.
-- **Export the matches** of a result to Markdown or text, one `file:line: text` per matching line.
+- **Export the matches** of a result. Markdown: a heading per file, then the matching lines, each with a **link to its page** (PDF, DjVu) or line. Text: `file:line: text`.
 - UTF-8 and UTF-16, plus a second pass in a national code page (windows-1251 by default) for non-ASCII text.
 - The last searches stay as folders in the plugin root; each can be repeated or changed.
 - A settings window; dark and light theme; English, Russian and Ukrainian.
@@ -89,11 +89,23 @@ If nothing is set, GrepFS uses the first installed of Notepad++, VS Code, VSCodi
 - At most 5000 files per search by default.
 - Settings and the remembered searches (with the searched words and folders) are stored in the plugin folder.
 
+## Links in the exported Markdown
+
+A link looks like `file:///C:/Books/book.pdf#page=12` or `file:///C:/code/a.py#L12`. What a click does depends on the program that shows the Markdown; many open the file and ignore the page. A program of your own can pass such a link to GrepFS, which opens the page (or the line in your editor):
+
+```
+rundll32.exe "<plugin folder>\GrepFS.wfx64",GrepOpen <link>
+```
+
+Characters outside ASCII are written as `%XX` (UTF-8) on that command line.
+
 ## Version history
 
 ### 1.5 (2026-12-08)
 
 - **Fixed:** Ctrl+Q / Lister on a result did not show the matches in Total Commander (since 1.1).
+- **Fixed:** Enter opened a PDF on page 1 when SumatraPDF was closed and had never shown that book.
+- Markdown export is easier to read: the file name once, the found text in bold, page or line numbers as links.
 - The search window lists the files as they are found.
 - [DjVuView](https://github.com/sergiokapone/tc-djvuview) 1.1 gets the found page and text from GrepFS and shows them.
 
