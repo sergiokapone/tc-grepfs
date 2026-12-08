@@ -106,6 +106,7 @@ Characters outside ASCII are written as `%XX` (UTF-8) on that command line.
 - **Fixed:** Ctrl+Q / Lister on a result did not show the matches in Total Commander (since 1.1).
 - **Fixed:** Enter opened a PDF on page 1 when SumatraPDF was closed and had never shown that book.
 - Markdown export is easier to read: the file name once, the found text in bold, page or line numbers as links.
+- The export no longer shows the search window with its file list; a long export has a small window of its own.
 - The search window lists the files as they are found.
 - [DjVuView](https://github.com/sergiokapone/tc-djvuview) 1.1 gets the found page and text from GrepFS and shows them.
 
