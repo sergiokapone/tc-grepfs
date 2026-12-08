@@ -1,4 +1,4 @@
-GrepFS 1.4 - search in file contents for Total Commander (file system plugin, 32 and 64 bit)
+GrepFS 1.5 - search in file contents for Total Commander (file system plugin, 32 and 64 bit)
 Freeware. https://github.com/sergiokapone/tc-grepfs
 
 WHAT IT DOES
@@ -13,6 +13,9 @@ WHAT IT DOES
   A plain text search finds a phrase even when a line ends in the middle of it, and takes
   the Cyrillic letters ie and io as one. In books, words hyphenated at the end of a line
   are found as whole words.
+
+  The DjVu viewer plugin DjVuView 1.1 (github.com/sergiokapone/tc-djvuview) shows a found
+  book in Quick View on the found page, with the searched text highlighted.
 
 INSTALL
   Open this zip in Total Commander and confirm. The plugin appears in Network Neighborhood
