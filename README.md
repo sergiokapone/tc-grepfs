@@ -2,7 +2,7 @@
 
 A file system plugin (WFX) for Total Commander, 32 and 64 bit, freeware. It runs [ripgrep](https://github.com/BurntSushi/ripgrep) (included) and shows what it found as a folder.
 
-**Download:** [GrepFS 1.5](https://github.com/sergiokapone/tc-grepfs/releases/latest)
+**Download:** [GrepFS 1.6](https://github.com/sergiokapone/tc-grepfs/releases/latest)
 
 ![The search window](screenshots/search.png)
 
@@ -12,7 +12,7 @@ A file system plugin (WFX) for Total Commander, 32 and 64 bit, freeware. It runs
 
 - Each found file is a row in the panel with the columns **Matches**, **Line**, **Fragment** (the text around the first match) and **Folder**.
 - **Enter** or **F3** opens the file in your editor **at the found line**. **Alt+Enter** shows the file in its real folder.
-- **F4** and **F5** work on the real file. **F8** only removes the row from the results; the file is never deleted, and moving is refused.
+- **F5** copies the real file. **F4** edits a copy, and Total Commander writes the changes back to the real file. **F8** only removes the row from the results; the file is never deleted, and moving is refused.
 - Regular expressions, match case, whole words, hidden files, `.gitignore`, file masks (`*.c;*.h`, `!*.log`).
 - **Ctrl+Q** on a result shows every match with a few lines around it, highlighted (needs the Lister part, see below).
 - **PDF, DjVu, DOCX, ODT, EPUB** (optional, see below); for PDF and DjVu the page of the first match.
@@ -23,14 +23,14 @@ A file system plugin (WFX) for Total Commander, 32 and 64 bit, freeware. It runs
 - Search only in the **selected** files and folders, or **narrow down** the found files by another text.
 - Drop-down lists of earlier search texts and ready file masks.
 - Skips `node_modules`, `__pycache__`, `build` and `_archive` folders: a visible check box in the search window; the list is a setting.
-- **Export the matches** of a result. Markdown: a heading per file, then the matching lines, each with a **link to its page** (PDF, DjVu) or line. Text: `file:line: text`.
+- **Export the matches** of a result. Markdown: a heading per file; in a book each match as a short passage (with the end of the line before and the start of the line after) and a **link to its page** (PDF, DjVu); in a text file the matching line with a link to it; the found text in bold, also for a regular expression. After saving, the file can be opened at once. Text: `file:line: text`.
 - UTF-8 and UTF-16, plus a second pass in a national code page (windows-1251 by default) for non-ASCII text.
 - The last searches stay as folders in the plugin root; each can be repeated or changed.
 - A settings window; dark and light theme; English, Russian and Ukrainian.
 
 ## Install
 
-1. Open `GrepFS-1.5.zip` in Total Commander and confirm the installation.
+1. Open `GrepFS-1.6.zip` in Total Commander and confirm the installation.
 2. The plugin appears in Network Neighborhood as `GrepFS`. Keep this name: F3 and the button below rely on it.
 
 ## Search the current folder with a hotkey (recommended)
@@ -100,6 +100,14 @@ rundll32.exe "<plugin folder>\GrepFS.wfx64",GrepOpen <link>
 Characters outside ASCII are written as `%XX` (UTF-8) on that command line.
 
 ## Version history
+
+### 1.6 (2026-12-14)
+
+- **Fixed:** F4 on a found file edited a temporary copy, and the changes were lost. Now Total Commander writes them back to the real file.
+- **Fixed:** a PDF opens on the found page also when SumatraPDF is already running with another book, or "reuse instance" is off.
+- Markdown export: in a book each match is a short passage (with the end of the line before and the start of the line after) and a link to its page; the found text is in bold, also for a regular expression; a long line is cut around the match.
+- After the export, the file can be opened at once.
+- F3 on the row "Export the matches" describes the new format.
 
 ### 1.5 (2026-12-08)
 

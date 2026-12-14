@@ -1,4 +1,4 @@
-GrepFS 1.5 - search in file contents for Total Commander (file system plugin, 32 and 64 bit)
+GrepFS 1.6 - search in file contents for Total Commander (file system plugin, 32 and 64 bit)
 Freeware. https://github.com/sergiokapone/tc-grepfs
 
 WHAT IT DOES
@@ -7,7 +7,8 @@ WHAT IT DOES
 
   Enter, F3   open the file in the editor at the found line
   Alt+Enter   show the file in its real folder
-  F4, F5      work on the real file
+  F5          copies the real file
+  F4          edits a copy; Total Commander writes the changes back to the real file
   F8          removes the row from the results only; no file is ever deleted
 
   A plain text search finds a phrase even when a line ends in the middle of it, and takes
@@ -59,7 +60,8 @@ LISTS, SKIPPED FOLDERS, EXPORT
   "Find" and "Files" drop down earlier texts and ready masks (settings: "Mask sets").
   The folders node_modules, __pycache__, build and _archive are skipped while the box
   "Skip the folders" is checked (settings: "Folders to skip", or none).
-  The row "Export the matches" saves the matches to .md (a link to the page or line on each)
+  The row "Export the matches" saves the matches to .md (in books a short passage around each
+  match with a link to the page, in text files the line with a link to it)
   or to .txt (file:line: text). A program of your own can open such a link at the page:
   rundll32.exe "<plugin folder>\GrepFS.wfx64",GrepOpen <link>   (non-ASCII as %XX, UTF-8)
 
