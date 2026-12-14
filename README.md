@@ -108,6 +108,7 @@ Characters outside ASCII are written as `%XX` (UTF-8) on that command line.
 - Markdown export: in a book each match is a short passage (with the end of the line before and the start of the line after) and a link to its page; the found text is in bold, also for a regular expression; a long line is cut around the match.
 - After the export, the file can be opened at once.
 - F3 on the row "Export the matches" describes the new format.
+- Right click > Properties on the plugin folder opens the settings window.
 
 ### 1.5 (2026-12-08)
 
