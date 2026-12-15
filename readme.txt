@@ -1,4 +1,4 @@
-GrepFS 1.6 - search in file contents for Total Commander (file system plugin, 32 and 64 bit)
+GrepFS 1.6.1 - search in file contents for Total Commander (file system plugin, 32 and 64 bit)
 Freeware. https://github.com/sergiokapone/tc-grepfs
 
 WHAT IT DOES

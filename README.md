@@ -2,7 +2,7 @@
 
 A file system plugin (WFX) for Total Commander, 32 and 64 bit, freeware. It runs [ripgrep](https://github.com/BurntSushi/ripgrep) (included) and shows what it found as a folder.
 
-**Download:** [GrepFS 1.6](https://github.com/sergiokapone/tc-grepfs/releases/latest)
+**Download:** [GrepFS 1.6.1](https://github.com/sergiokapone/tc-grepfs/releases/latest)
 
 ![The search window](screenshots/search.png)
 
@@ -30,7 +30,7 @@ A file system plugin (WFX) for Total Commander, 32 and 64 bit, freeware. It runs
 
 ## Install
 
-1. Open `GrepFS-1.6.zip` in Total Commander and confirm the installation.
+1. Open `GrepFS-1.6.1.zip` in Total Commander and confirm the installation.
 2. The plugin appears in Network Neighborhood as `GrepFS`. Keep this name: F3 and the button below rely on it.
 
 ## Search the current folder with a hotkey (recommended)
@@ -100,6 +100,11 @@ rundll32.exe "<plugin folder>\GrepFS.wfx64",GrepOpen <link>
 Characters outside ASCII are written as `%XX` (UTF-8) on that command line.
 
 ## Version history
+
+### 1.6.1 (2026-12-15)
+
+- Smooth (anti-aliased) buttons, check boxes and the turning dots of the search window, the same in all dark and light windows.
+- Messages and questions of the plugin use the Total Commander theme (dark in a dark Total Commander) instead of the light system box.
 
 ### 1.6 (2026-12-14)
 
